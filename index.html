@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03050a">
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <canvas id="binary" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <canvas id="net-canvas" aria-hidden="true"></canvas>
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow"><span class="dot"></span><span data-field="status"></span></p>
+      <h1 class="name" data-field="name"></h1>
+      <p class="role"><span class="prompt">&gt;</span> <span data-field="role"></span><span class="caret"></span></p>
+      <p class="tagline" data-field="tagline"></p>
+      <ul class="meta" id="meta"></ul>
+      <div class="links" id="links"></div>
+      <ul class="chips" id="focus"></ul>
+      <aside class="now" id="now" aria-label="What I'm working on"></aside>
+    </section>
+
+    <section class="network" id="network" aria-label="Neural map">
+      <span class="map-anchor" id="map"></span>
+      <div class="brain-slot" aria-hidden="true"></div>
+      <div class="topics">
+        <a class="topic t-experience" href="experience.html" data-transition>
+          <span class="topic-orb"><b>01</b></span>
+          <span class="topic-text"><span class="topic-label">Experience</span><span class="topic-sub">where I've worked</span></span>
+        </a>
+        <a class="topic t-projects" href="projects.html" data-transition>
+          <span class="topic-orb"><b>02</b></span>
+          <span class="topic-text"><span class="topic-label">Projects</span><span class="topic-sub">what I've built</span></span>
+        </a>
+        <a class="topic t-studies" href="studies.html" data-transition>
+          <span class="topic-orb"><b>03</b></span>
+          <span class="topic-text"><span class="topic-label">Studies</span><span class="topic-sub">what I've learned</span></span>
+        </a>
+        <a class="topic t-certifications" href="certifications.html" data-transition>
+          <span class="topic-orb"><b>04</b></span>
+          <span class="topic-text"><span class="topic-label">Certifications</span><span class="topic-sub">what I've earned</span></span>
+        </a>
+      </div>
+      <section class="learning" id="learning" aria-label="Learning curve"></section>
+    </section>
+    <footer class="foot"></footer>
+  </main>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/binary.js"></script>
+  <script src="assets/js/neural.js"></script>
+  <script src="assets/js/learning.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>
